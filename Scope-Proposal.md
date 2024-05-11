@@ -12,4 +12,4 @@
 * email
 
 ## Member Roles
-* to be updated
+* Done Assigning the member for Figma Design
