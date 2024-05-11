@@ -8,7 +8,6 @@
 * option to view detailed information about recommended strand
 
 ## Limitations
-* ability for users to print their recommendations
 * limited to senior high school tracks/strands only
 * 
 
