@@ -9,7 +9,7 @@
 
 ## Limitations
 * limited to senior high school tracks/strands only
-* 
+* email
 
 ## Member Roles
 * to be updated
