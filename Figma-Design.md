@@ -1,16 +1,16 @@
 ## Figma link design for assessment!!
 ## Assigned
-#### **Nin Alamo**
-- Login Page ([Login Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/6))
+#### **Aira Fugen**
+- Login Page ([Login Page](https://www.figma.com/design/T55LjQWOwTNO2hqTq02BBk/LOGIN-DESIGN1?node-id=0-1&t=UVfAI2Zu26gIA580-0))
 
 ## Assigned
-#### **Nin Alamo**
+#### **Meliza Bande**
 - Registration Page ([Login Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/6))
 
 ## Assigned
-#### **Nin Alamo**
+#### **Mary Kariene Go**
 - Home Page ([Login Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/6))
 
 ## Assigned
-#### **Nin Alamo**
+#### **Kate Ashley Valdez**
 - Form Page ([Login Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/6))
