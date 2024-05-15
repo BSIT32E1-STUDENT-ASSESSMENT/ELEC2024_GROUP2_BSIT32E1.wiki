@@ -8,7 +8,7 @@
 - Registration Page ([Registration Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/6))
 
 ## Assigned
-#### **Mary Karienne Go**
+#### **Mary Kierine Go**
 - Home Page ([Home Page](https://www.figma.com/design/PWo2Cy0EFqNEvCWnuO8YXm/HOME-PAGE?node-id=0-1&t=90VrR93yzBxA5CDJ-0))
 
 ## Assigned
@@ -17,6 +17,6 @@
 
 
 ## Assigned
-#### **Aubrey Mae Villa**
+#### **Aubrey Mae Villareal**
 - Form Page ([Form Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/6))
 ## Assigned
