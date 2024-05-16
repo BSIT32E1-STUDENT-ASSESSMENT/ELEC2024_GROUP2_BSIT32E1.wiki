@@ -16,8 +16,8 @@
 
 ## Assigned
 #### **Rizalyn Mance**
-- Profile Page ([Profile Page](https://www.figma.com/design/PWo2Cy0EFqNEvCWnuO8YXm/HOME-PAGE?node-id=0-1&t=90VrR93yzBxA5CDJ-0))
-**In Backlog**
+- Profile Page ([Profile Page](https://www.figma.com/design/3HoesqECUl6yTFec9CJatV/Profile?node-id=1-8&t=MK8Te6SlbxwXwUMG-0))
+**In Review**
 
 
 ## Assigned
