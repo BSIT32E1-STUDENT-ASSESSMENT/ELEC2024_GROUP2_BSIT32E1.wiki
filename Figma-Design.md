@@ -1,15 +1,12 @@
 # Figma link design for assessment!!
 ## FIGMA DESIGN RESULT: [Figma link](https://www.figma.com/design/8bJc7W4ZaZRnIKjTeklsKX/Figma-Design-for-Student-Assessment?node-id=0-1&t=uEW88X5GdlIUOauw-0)
 
-
+##### Member(s)
 #### **Aira Fugen**
-- Login Page ([Login Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/1)) 
-**In Review**
-
-## Assigned
+ - [ ] Login Page ([Login Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/1)) 
 #### **Meliza Bande**
-- Registration Page ([Registration Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/4))
-**In Review**
+ - [ ] Registration Page ([Registration Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/4))
+
 
 ## Assigned
 #### **Mary Kierine Go**
