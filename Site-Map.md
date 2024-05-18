@@ -21,3 +21,11 @@
         I-->E
         K-->E
 ```
+
+```C#
+public class Test { }
+```
+
+```VB
+Dim v as Integer
+```
