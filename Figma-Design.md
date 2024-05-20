@@ -3,24 +3,12 @@
 
 ### Member(s)
 #### **Aira Fugen**
- - [ ] Login Page ([Login Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/1)) 
+ - [x] Login Page ([Login Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/1)) 
 #### **Meliza Bande**
- - [ ] Registration Page ([Registration Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/4))
-
-
-## Assigned
+ - [x] Registration Page ([Registration Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/4))
 #### **Mary Kierine Go**
-- Home Page ([Home Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/5))
-**In Review**
-
-## Assigned
+- [x] Home Page ([Home Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/5))
 #### **Rizalyn Mance**
-- Profile Page ([Profile Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/45))
-**In Review**
-
-
-## Assigned
+- [ ] Profile Page ([Profile Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/45)) In review
 #### **Aubrey Mae Villareal**
-- Form Page ([Form Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/44))
-**In Review**
-## Assigned
+- [x] Form Page ([Form Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/44))
