@@ -9,6 +9,6 @@
 #### **Mary Kierine Go**
 - [x] Home Page ([Home Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/5))
 #### **Rizalyn Mance**
-- [ ] Profile Page ([Profile Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/45)) In review
+- [x] Profile Page ([Profile Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/45))
 #### **Aubrey Mae Villareal**
-- [x] Form Page ([Form Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/44))
+- [x] Form Page ([Form Page](https://github.com/BSIT32E1-STUDENT-ASSESSMENT/ELEC2024_GROUP2_BSIT32E1/issues/44)
