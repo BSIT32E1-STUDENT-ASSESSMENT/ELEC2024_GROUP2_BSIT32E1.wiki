@@ -1,7 +1,7 @@
 ```mermaid
     flowchart TD
-      subgraph First
-        A(Login page)-->B(Home)
+      subgraph Login page
+        A(Login page)-->B(Home page)
         A-->C(Registration Page)
         C-->A(Login Page)
         
@@ -10,20 +10,29 @@
 ```
 ```mermaid
     flowchart TD
-      subgraph First
-        A(Home Page -Introduction)-->B(Form - Input Grades)
+      subgraph Student module
+        A(Home Page)-->B(Profile - Student Information)
         
       end
-      subgraph Second
-        A(Home)-->C(Profile - Student Information)
-        B-->D(List of Subjects)
-        D-->G(Recommendations of Strands)
+      subgraph Student List
+        B-->C(Student list)
+        C-->D(Results)
       end
-      subgraph Third
-        B-->F(Result - Suggestion Strand)
-        C-->F(Result - Suggestion Strand)
+        D-->E(End)
+
+
+```
+
+```mermaid
+    flowchart TD
+      subgraph Adviser module
+        A(Login Page)-->B(Dashboard - Information)
         
       end
-        F-->E(End)
+      subgraph Table module
+        B-->C(Input of Student grade list)
+        C-->D(Results)
+      end
+        D-->E(End)
 
 ```
